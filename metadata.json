@@ -1,0 +1,6 @@
+{
+  "name": "Estetic Dent – Odontología Integral Especializada",
+  "description": "Landing page profesional y minimalista para Estetic Dent en Arequipa. Catálogo de servicios odontológicos, armonización facial, citas directas por WhatsApp y ubicación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
